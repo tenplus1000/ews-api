@@ -1,3 +1,5 @@
+![ews-api — 為遊戲場景判斷是非題與選擇題的小型模型。](docs/cover.png)
+
 # ews：判遊戲場景的小型是非題／選擇題判官
 
 [English](README.md) · [模型卡](MODEL_CARD.zh-TW.md)

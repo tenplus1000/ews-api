@@ -1,3 +1,5 @@
+![ews-api — A small yes/no and multiple-choice judge for game scenes.](docs/cover.png)
+
 # ews — a small yes/no and multiple-choice judge for game scenes
 
 [中文](README.zh-TW.md) · [Model card](MODEL_CARD.md)
